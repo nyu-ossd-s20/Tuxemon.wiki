@@ -18,9 +18,15 @@ https://github.com/Tuxemon/Tuxemon/issues/769 - David Wen, Reported more issues 
 
 
 https://github.com/Tuxemon/Tuxemon/pull/722 - David Wen, Added a control that was missing to the readme.
+
 https://github.com/Tuxemon/Tuxemon/pull/741 - David Wen, Fixes syntax warning when using python 3.8.
+
 https://github.com/Tuxemon/Tuxemon/pull/747 - Austin Tian, Response to issue 721.
+
 https://github.com/Tuxemon/Tuxemon/pull/750 - David Wen, Response to issue 711.
+
 https://github.com/Tuxemon/Tuxemon/pull/751 - David Wen, Made a sprite transparent.
+
 https://github.com/Tuxemon/Tuxemon/pull/766 - David Wen, Fixes some issues with the cursor.
+
 https://github.com/Tuxemon/Tuxemon/pull/768 - David Wen, Fixes some issues with combat animations.
