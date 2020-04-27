@@ -4,6 +4,8 @@ https://github.com/Tuxemon/Tuxemon/issues/711 - David Wen, Front and back sprite
 
 https://github.com/Tuxemon/Tuxemon/issues/721 - Austin Tian, customizing controls feature request
 
+https://github.com/Tuxemon/Tuxemon/issues/730 - David Wen, Reported issue about the game crashing upon speaking to specific NPC.
+
 https://github.com/Tuxemon/Tuxemon/issues/731 - Ryan Li
 
 https://github.com/Tuxemon/Tuxemon/issues/732 - Kyle Nelson
