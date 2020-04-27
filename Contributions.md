@@ -1,5 +1,3 @@
-## Contributions
-
 ## Issues
 
 https://github.com/Tuxemon/Tuxemon/issues/711 - David Wen, Front and back sprite discussion.
