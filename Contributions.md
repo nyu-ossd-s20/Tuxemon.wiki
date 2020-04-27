@@ -1,6 +1,6 @@
-Contributions
+## Contributions
 
-Issues
+## Issues
 
 https://github.com/Tuxemon/Tuxemon/issues/711 - David Wen, Front and back sprite discussion.
 
@@ -19,7 +19,7 @@ https://github.com/Tuxemon/Tuxemon/issues/757 - David Wen, Reported issue about 
 https://github.com/Tuxemon/Tuxemon/issues/769 - David Wen, Reported more issues that I noticed with combat animations.
 
 
-Pull Requests
+## Pull Requests
 
 https://github.com/Tuxemon/Tuxemon/pull/722 - David Wen, Added a control that was missing to the readme.
 
